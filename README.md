@@ -1,4 +1,8 @@
-<h1 align="center">🌟 Spring-Boot-Microservices-Banking-Application 🌟</h1>
+<h1 align="center">🌟 Vaultiq 🌟</h1>
+
+**This repository belongs to Sidhant Pande.**
+
+Repository: [https://github.com/sidhantpande/Vaultiq.git](https://github.com/sidhantpande/Vaultiq.git)
 <h2>📋 Table of Contents</h2>
 
 - [🔍 About](#-about)
